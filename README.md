@@ -145,4 +145,4 @@ This project provided practical experience with:
 
 # Author
 
-**asallam**
+**Akram Sallam**
